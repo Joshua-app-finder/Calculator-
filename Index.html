@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator Plus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+</head>
+<body class="dark-mode">
+
+    <div class="calculator">
+        <div class="calc-header">
+            <div class="menu-container">
+                <button class="menu-btn" id="menuBtn">&#8942;</button>
+                <div class="dropdown" id="dropdownMenu">
+                    <button id="themeToggleBtn">Toggle Theme</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="display">
+            <div id="previousOperand" class="previous-operand"></div>
+            <div id="currentOperand" class="current-operand">0</div>
+        </div>
+
+        <div class="buttons">
+            <button class="btn action-btn" data-clear>C</button>
+            <button class="btn action-btn" data-toggle-sign>&plusmn;</button>
+            <button class="btn action-btn" data-percent>%</button>
+            <button class="btn operator-btn" data-operation="/">&divide;</button>
+
+            <button class="btn number-btn">7</button>
+            <button class="btn number-btn">8</button>
+            <button class="btn number-btn">9</button>
+            <button class="btn operator-btn" data-operation="*">&times;</button>
+
+            <button class="btn number-btn">4</button>
+            <button class="btn number-btn">5</button>
+            <button class="btn number-btn">6</button>
+            <button class="btn operator-btn" data-operation="-">&minus;</button>
+
+            <button class="btn number-btn">1</button>
+            <button class="btn number-btn">2</button>
+            <button class="btn number-btn">3</button>
+            <button class="btn operator-btn" data-operation="+">+</button>
+
+            <button class="btn number-btn zero-btn">0</button>
+            <button class="btn number-btn">.</button>
+            <button class="btn equals-btn" data-equals>=</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
